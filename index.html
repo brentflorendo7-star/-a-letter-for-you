@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Letter For You ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f8eee9;
+  color: #684d50;
+  font-family: 'DM Sans', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 15px;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+}
+
+.top {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #b78b8c;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  color: #815d62;
+  font-weight: 500;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #ad8889;
+  margin-bottom: 35px;
+}
+
+.envelope {
+  background: #e8c9c5;
+  border-radius: 8px;
+  padding: 35px 15px;
+  cursor: pointer;
+  box-shadow: 0 12px 35px #b78b8c30;
+}
+
+.heart { font-size: 45px; }
+
+.envelope p {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+}
+
+.tap {
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 15px;
+}
+
+.letter {
+  display: none;
+  background: #fffaf5;
+  padding: 35px 27px;
+  margin-top: 25px;
+  border-radius: 5px;
+  text-align: left;
+  box-shadow: 0 12px 40px #a77c7020;
+  line-height: 1.9;
+  font-size: 14px;
+  animation: appear 0.8s ease;
+}
+
+.letter h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  color: #91676b;
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.letter p { margin-bottom: 19px; }
+
+.signature {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 19px;
+  color: #a8757b;
+  margin-top: 30px;
+}
+
+.footer {
+  font-size: 11px;
+  color: #b58d8c;
+  letter-spacing: 2px;
+  margin-top: 30px;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<div class="top">A LITTLE SOMETHING FOR YOU</div>
+
+<h1>For My Dear ♡</h1>
+<div class="subtitle">A letter filled with little thoughts of you</div>
+
+<div class="envelope" onclick="openLetter()">
+  <div class="heart">💌</div>
+  <p>A letter, just for you</p>
+  <div class="tap">TAP TO OPEN</div>
+</div>
+
+<div class="letter" id="letter">
+<h2>My dear,</h2>
+
+<p>You know, there are little things about you that I find really adorable, and I don't think I've told you enough about them.</p>
+
+<p>I find it so cute how you show your mom the things you like, even the messages I send you. There's something really sweet about knowing that when something makes you happy, you want to share it with her. It makes me feel a little special knowing I somehow become part of those little moments, too.</p>
+
+<p>And you know what else? It's honestly adorable how you sometimes overthink my messages. Although I'd rather you didn't worry too much about what I say, I can't deny that I find it cute how much thought you put into even the smallest things I tell you.</p>
+
+<p>You're also a little possessive sometimes, and I won't lie, I find that side of you pretty cute. I like knowing that you have your own little ways of showing that you care. Just don't let it turn into worrying, okay?</p>
+
+<p>And honestly, you're just so cute. Not only because of how you look, but because of these little habits, your reactions, and the things you do without realizing how adorable they are.</p>
+
+<p>I wonder how many more little things I'll discover about you. Whatever they are, I hope you never feel the need to hide those little sides of yourself from me.</p>
+
+<div class="signature">With love, ♡</div>
+</div>
+
+<div class="footer">MADE WITH LOVE · JUST FOR YOU</div>
+</div>
+
+<script>
+function openLetter() {
+  document.getElementById("letter").style.display = "block";
+  document.querySelector(".envelope").style.display = "none";
+  document.getElementById("letter").scrollIntoView({behavior:"smooth"});
+}
+</script>
+</body>
+</html>
